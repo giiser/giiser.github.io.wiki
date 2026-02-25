@@ -1,0 +1,1 @@
+“Subjecta is a CMS-driven educational platform where content editors can add subjects, lessons, and quizzes without app updates.”
